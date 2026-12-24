@@ -11,15 +11,15 @@
   <header>
     <a class="brand" href="index.html">Sakina</a>
     <h1>Privacy Policy</h1>
-    <p class="effective-date">Effective date: December 6, 2026</p>
+    <p class="effective-date">Effective date: December 24, 2026</p>
   </header>
 
   <div class="notice">
     <strong>In short:</strong> Sakina stores your account, your duas, your reflections and
     check-ins, and your subscription state so the app works across devices. We do not sell
     your data. We do not share what you write with advertisers. The AI features send the text
-    you type to OpenAI to write a dua or reflection, and Google reads a dua aloud when you
-    press Listen. Your location is used only on your phone to work out prayer times and never
+    you type to OpenAI to write a dua or reflection. To read a dua aloud, its text is sent to
+    a voice service: ElevenLabs, reached through OpenRouter, or Google. Your location is used only on your phone to work out prayer times and never
     leaves it. The microphone is used only while you dictate, and we never receive or keep a
     recording. Photos are opened only when you choose a screenshot to attach to feedback.
     A dua is only seen by others if you choose to share it with "Ask others". You can delete
@@ -214,7 +214,7 @@
     <li>Operate the Service — sign you in, sync your duas and journal across devices, remember your preferences.</li>
     <li>Personalize the experience — show you Names, verses, and duas that match what you've shared.</li>
     <li>Generate AI responses — your typed or dictated text is sent to OpenAI (see Section 4) to write duas and reflections.</li>
-    <li>Read duas aloud when you press Listen — the dua's text is sent to Google Text-to-Speech (see Section 4).</li>
+    <li>Read your duas aloud — the dua's text is sent to a voice service (ElevenLabs through OpenRouter, or Google Text-to-Speech; see Section 4). This happens when you press Listen, and also ahead of time, so the audio is ready when you make a dua or open your night.</li>
     <li>Work out prayer times on your phone, and send the reminders you asked for.</li>
     <li>Show an "Ask others" page to the people you share it with, and tell you when they said Ameen.</li>
     <li>Read and answer your feedback, and fix the problems it reports.</li>
@@ -250,10 +250,24 @@
       <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">Privacy policy</a>.
     </li>
     <li>
-      <strong>Google Cloud Text-to-Speech</strong> — reads a dua aloud when you press
-      Listen. Our server sends Google the text of that dua only (no account details), and
+      <strong>OpenRouter and ElevenLabs</strong> — turn the text of your dua into speech, in
+      the same voice as the nightly stories. Our server sends OpenRouter the text of that dua
+      only (no account details), OpenRouter passes it to ElevenLabs to make the audio, and
       the audio comes back to your phone.
+      <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener">OpenRouter privacy policy</a>,
+      <a href="https://elevenlabs.io/privacy-policy" target="_blank" rel="noopener">ElevenLabs privacy policy</a>.
+    </li>
+    <li>
+      <strong>Google Cloud Text-to-Speech</strong> — reads a dua aloud in older versions of
+      the app, and when the service above is not available. Our server sends Google the text
+      of that dua only (no account details), and the audio comes back to your phone.
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy policy</a>.
+    </li>
+    <li>
+      <strong>Cloudflare</strong> — stores the nightly stories and their recordings, which
+      your phone downloads. Nothing you write is sent there; like any website, it can see
+      your phone's IP address.
+      <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Privacy policy</a>.
     </li>
     <li>
       <strong>Sentry</strong> — crash and error reporting (see Section 2.2). Receives
